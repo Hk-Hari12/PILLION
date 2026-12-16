@@ -1,0 +1,8 @@
+com\pillion\common\DtoMapperPrivacyTest.class
+com\pillion\security\AuthRateLimitFilterTest.class
+com\pillion\module\admin\AdminControllerTest$1.class
+com\pillion\module\ride\RideServiceTest$1.class
+com\pillion\module\admin\AdminControllerTest.class
+com\pillion\module\ride\RideServiceTest.class
+com\pillion\common\RouteEstimatorTest.class
+com\pillion\security\JwtServiceTest.class

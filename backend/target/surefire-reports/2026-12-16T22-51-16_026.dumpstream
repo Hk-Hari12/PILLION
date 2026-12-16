@@ -1,0 +1,5 @@
+# Created at 2026-12-16T22:51:17.715
+Boot Manifest-JAR contains absolute paths in classpath 'E:\project\Pillion Original\backend\target\test-classes'
+Hint: <argLine>-Djdk.net.URLClassPath.disableClassPathURLCheck=true</argLine>
+'other' has different root
+

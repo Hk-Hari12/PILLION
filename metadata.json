@@ -1,0 +1,6 @@
+{
+  "name": "PILLION — Peer-to-Peer Ride Sharing",
+  "description": "Travel Together. Go Further. Connect with verified drivers and companions travelling along your route.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

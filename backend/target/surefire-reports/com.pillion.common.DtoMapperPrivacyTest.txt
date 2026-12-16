@@ -1,0 +1,4 @@
+-------------------------------------------------------------------------------
+Test set: com.pillion.common.DtoMapperPrivacyTest
+-------------------------------------------------------------------------------
+Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.128 s -- in com.pillion.common.DtoMapperPrivacyTest
